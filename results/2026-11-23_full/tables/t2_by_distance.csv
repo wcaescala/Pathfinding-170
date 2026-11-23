@@ -1,0 +1,9 @@
+,success_pct,success_pct,success_pct,time_median_ms,time_median_ms,time_median_ms,expanded_median,expanded_median,expanded_median
+distance_tier,Long,Medium,Short,Long,Medium,Short,Long,Medium,Short
+algorithm,,,,,,,,,
+astar,100.0,100.0,100.0,27.364,2.188,0.213,2286.0,158.0,9.0
+bfs,100.0,100.0,100.0,70.017,14.982,1.356,6656.0,1745.0,139.0
+dfs,100.0,100.0,100.0,43.484,9.785,3.035,3873.0,1105.0,476.0
+dijkstra,100.0,100.0,100.0,94.69,20.071,2.024,6936.0,1960.0,169.0
+gbfs,100.0,100.0,100.0,7.428,1.086,0.173,687.0,72.0,9.0
+jps,100.0,100.0,100.0,13.043,3.736,1.698,61.5,11.0,3.0

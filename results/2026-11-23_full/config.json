@@ -1,0 +1,30 @@
+{
+  "run_id": "2026-11-23_full",
+  "seed": 42,
+  "k": 5,
+  "maps": [
+    "ht_store.map",
+    "lt_foundry_n.map",
+    "ht_playershouse_n.map",
+    "ca_cave.map",
+    "ht_keep.map",
+    "w_encounter1.map",
+    "lt_0_lowtown.map",
+    "w_woundedcoast.map",
+    "dr_0_deeproads.map"
+  ],
+  "algorithms": [
+    "bfs",
+    "dfs",
+    "dijkstra",
+    "gbfs",
+    "astar",
+    "jps"
+  ],
+  "repeats": 3,
+  "timeout_s": 5.0,
+  "max_nodes": 100000,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "linux",
+  "git_commit": "678995314e1f53518dafbbd2391c8ac59a66ec02"
+}
